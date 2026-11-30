@@ -1,0 +1,7 @@
+RJ14AB1234 car Lane1 Slot1 Rs.50
+RJ14CD5678 bus Lane2 Slot1 Rs.100
+RJ20EF9012 truck Lane1 Slot2 Rs.150
+RJ14AB1234 car Lane1 Slot2 Rs.25
+RJ14GH3456 bike Lane2 Slot2 Rs.30
+Total Vehicles: 5
+Total Revenue: Rs.355
